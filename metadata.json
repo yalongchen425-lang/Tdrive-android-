@@ -1,0 +1,6 @@
+{
+  "name": "Tdrive+",
+  "description": "基於 Telegram Bot API 的專業雲端硬碟，支援多檔上傳與拖放、自動與自訂分類、圖片/PDF/影音/文字預覽、回收桶管理、容量圓環統計、自適應電腦版面與桌面小工具。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
